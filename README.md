@@ -1,5 +1,8 @@
 # Network File Transfer and Communication System
 
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat&logo=python&logoColor=white)](https://matplotlib.org/)
+
 A Python implementation of reliable file transfer over both **UDP** and **TCP**, with retransmission handling, acknowledgment mechanisms, and performance visualization.
 
 ## Overview
@@ -26,3 +29,12 @@ A Python implementation of reliable file transfer over both **UDP** and **TCP**,
 
 - Python 3
 - `matplotlib`
+
+---
+
+## Author
+
+**Ahmed Mossad** — Data Science & AI, Zewail City
+
+- GitHub: [@ahmedm0ssad](https://github.com/ahmedm0ssad)
+- LinkedIn: [Ahmed Mossad](https://linkedin.com/in/ahmed-mossad-4528202b2)
